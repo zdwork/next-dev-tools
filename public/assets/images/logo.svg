@@ -1,0 +1,6 @@
+<svg width="240" height="80" viewBox="0 0 240 80" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <!-- 红色实心长方形背景 -->
+  <rect width="240" height="80" rx="16" fill="#FF4C4C"/>
+  <!-- 垂直和水平居中的白色文字 error.cn，字体稍微小一点 -->
+  <text x="120" y="50%" text-anchor="middle" dominant-baseline="middle" font-family="Inter, Arial, sans-serif" font-size="44" fill="#fff" font-weight="bold">error.cn</text>
+</svg>

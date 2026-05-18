@@ -1,0 +1,85 @@
+{
+  "name": "next-dev-tools",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@hello-pangea/dnd": "^18.0.1",
+    "@iarna/toml": "^2.2.5",
+    "@mui/icons-material": "^9.0.1",
+    "@mui/material": "^9.0.1",
+    "@next/third-parties": "^16.2.6",
+    "@testing-library/dom": "^10.4.1",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/node": "^25.6.2",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "bcryptjs": "^3.0.3",
+    "bip39": "^3.1.0",
+    "crypto-js": "^4.2.0",
+    "diff": "^9.0.0",
+    "dompurify": "^3.4.2",
+    "fast-xml-parser": "^5.8.0",
+    "figlet": "^1.11.0",
+    "i18next": "^26.1.0",
+    "i18next-browser-languagedetector": "^8.2.1",
+    "ibantools": "^4.5.4",
+    "js-yaml": "^4.1.1",
+    "jwt-decode": "^4.0.0",
+    "libphonenumber-js": "^1.13.1",
+    "lorem-ipsum": "^3.0.0",
+    "marked": "^18.0.3",
+    "mathjs": "^15.2.0",
+    "next": "^16.2.6",
+    "next-i18next": "^16.0.6",
+    "nprogress": "^0.2.0",
+    "otpauth": "^9.5.1",
+    "qrcode": "^1.5.4",
+    "react": "^19.2.6",
+    "react-diff-viewer": "^3.1.1",
+    "react-dom": "^19.2.6",
+    "react-i18next": "^17.0.7",
+    "react-router-dom": "^7.15.0",
+    "slugify": "^1.6.9",
+    "sql-formatter": "^15.7.4",
+    "styled-components": "^6.4.1",
+    "tinycolor2": "^1.6.0",
+    "ua-parser-js": "^2.0.9",
+    "ulid": "^3.0.2",
+    "uuid": "^14.0.0",
+    "web-vitals": "^5.2.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "NODE_ENV=production next start",
+    "start-old": "react-scripts start",
+    "build-old": "GENERATE_SOURCEMAP=false react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3"
+  }
+}

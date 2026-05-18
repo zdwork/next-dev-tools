@@ -1,0 +1,19 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
+
+  mcp:
+    build:
+      context: ./mcp-server
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+    environment:
+      # Public SSE base URL (Cursor origin check). Default localhost locally; set in .env for production
+      MCP_BASE_URL: ${MCP_BASE_URL:-http://localhost:8080}
+    restart: unless-stopped
